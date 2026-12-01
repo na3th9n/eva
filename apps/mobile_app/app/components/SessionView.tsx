@@ -92,7 +92,7 @@ export default function SessionView({
 
   const mvcValue = calibration?.mvc_value ?? 0;
   // const mvcValue = 2.5
-  const calibratedChannel = (calibration?<div className="emg_ch"></div>annel ??
+  const calibratedChannel = (calibration?.emg_channel ??
     "emg_left_pec") as EmgChannel;
   const upperThreshold = mvcValue * 0.15;
   const lowerThreshold = mvcValue * 0.1;

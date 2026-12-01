@@ -159,7 +159,7 @@ export function useBle() {
     setConnectingId(device.id);
     try {
       const d = await device.connect();
-      await d.requestMTU(36);
+      await d.requestMTU(256);
       await d.discoverAllServicesAndCharacteristics();
       await subscribeToDevice(d);
       d.onDisconnected(() => {
